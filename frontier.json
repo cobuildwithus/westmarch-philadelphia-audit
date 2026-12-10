@@ -1,0 +1,12 @@
+{
+  "slug": "philadelphia-audit",
+  "nodeId": "philadelphia-audit",
+  "title": "Philadelphia spending audit",
+  "shortLabel": "Philadelphia audit",
+  "question": "Where does Philadelphia's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-philadelphia-audit",
+  "benchmarkToolsSha": null
+}
